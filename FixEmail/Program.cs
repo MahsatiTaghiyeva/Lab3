@@ -1,7 +1,7 @@
 ﻿//TAPŞIRIQ 1 — E-MAIL YOXLANIŞI
 //FixEmail adlı metod yaradın.
-string email = "test@code.edu.az";
-FixEmail(email);
+string email = "test.user@code.edu.az";
+Console.WriteLine(FixEmail(email)); 
 bool FixEmail(string email)
 {
     // E-mail boş ola bilməz.
